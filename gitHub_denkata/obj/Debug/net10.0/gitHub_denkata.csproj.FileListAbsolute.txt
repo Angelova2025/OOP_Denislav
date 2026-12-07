@@ -1,0 +1,15 @@
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\bin\Debug\net10.0\gitHub_denkata.exe
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\bin\Debug\net10.0\gitHub_denkata.deps.json
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\bin\Debug\net10.0\gitHub_denkata.runtimeconfig.json
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\bin\Debug\net10.0\gitHub_denkata.dll
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\bin\Debug\net10.0\gitHub_denkata.pdb
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_denkata.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_denkata.AssemblyInfoInputs.cache
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_denkata.AssemblyInfo.cs
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_denkata.csproj.CoreCompileInputs.cache
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_denkata.dll
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\refint\gitHub_denkata.dll
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_denkata.pdb
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_denkata.genruntimeconfig.cache
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\ref\gitHub_denkata.dll
+C:\Users\PC 408-12\source\repos\gitHub_denkata\gitHub_denkata\obj\Debug\net10.0\gitHub_d.74FFED87.Up2Date
