@@ -1,0 +1,15 @@
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\bin\Debug\net10.0\denkata git hub.exe
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\bin\Debug\net10.0\denkata git hub.deps.json
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\bin\Debug\net10.0\denkata git hub.runtimeconfig.json
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\bin\Debug\net10.0\denkata git hub.dll
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\bin\Debug\net10.0\denkata git hub.pdb
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata git hub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata git hub.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata git hub.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata git hub.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata git hub.dll
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\refint\denkata git hub.dll
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata git hub.pdb
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata git hub.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\ref\denkata git hub.dll
+C:\Users\Administrator\source\repos\denkata git hub\denkata git hub\obj\Debug\net10.0\denkata .DC65DC46.Up2Date
