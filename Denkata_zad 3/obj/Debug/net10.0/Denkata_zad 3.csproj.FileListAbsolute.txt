@@ -1,0 +1,15 @@
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\bin\Debug\net10.0\Denkata_zad 3.exe
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\bin\Debug\net10.0\Denkata_zad 3.deps.json
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\bin\Debug\net10.0\Denkata_zad 3.runtimeconfig.json
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\bin\Debug\net10.0\Denkata_zad 3.dll
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\bin\Debug\net10.0\Denkata_zad 3.pdb
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_zad 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_zad 3.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_zad 3.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_zad 3.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_zad 3.dll
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\refint\Denkata_zad 3.dll
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_zad 3.pdb
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_zad 3.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\ref\Denkata_zad 3.dll
+C:\Users\Administrator\source\repos\Denkata_zad 3\Denkata_zad 3\obj\Debug\net10.0\Denkata_.03E32489.Up2Date
