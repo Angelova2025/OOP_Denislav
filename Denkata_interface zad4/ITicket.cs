@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Denkata_interface_zad4
+{
+    internal interface ITicket
+    {
+        int CalculatePrice(int count);
+    }
+}
